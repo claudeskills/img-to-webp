@@ -1,4 +1,4 @@
-![SVG Cleaner](./assets/img-to-webp.svg)
+![IMG2WEBP](./assets/img-to-webp.svg)
 
 # Image to WebP Skill
 
